@@ -5,6 +5,7 @@
 ## Overview
 An asynchronous auth service API.
 
+Live API: https://authservice-api.duckdns.org/docs
 
 ## Tech Stack
 * **Language:** Python 3.12+
