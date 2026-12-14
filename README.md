@@ -58,7 +58,7 @@ Live API: https://authservice-api.duckdns.org/docs
 ### Running the System
 1. Clone the repository and navigate to the folder:
    ```bash
-   git clone https://github.com/stephanie-codehub/auth-service 
+   git clone https://github.com/stephanie-apps/auth-service 
    cd auth-service
    ```
 
